@@ -1,0 +1,62 @@
+# Environment
+.env
+*.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+.installed.cfg
+lib/
+lib64/
+.venv/
+venv/
+ENV/
+env/
+
+# UV
+.uv/
+uv.lock
+
+# Generated agent files (dynamic output from creator)
+agent*.py
+!src/research_swarm/agents/*.py
+
+# Research output — keep the directory, ignore generated reports
+output/*
+!output/.gitkeep
+
+# Sandbox — local experimentation, generated agent scripts, scratch files
+sandbox/*
+!sandbox/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Claude
+.claude/CLAUDE.md
